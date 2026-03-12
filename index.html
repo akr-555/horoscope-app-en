@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔮 Today's Horoscope ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔮 Today's Horoscope ✨</h1>
+      <p class="date" id="today-date"></p>
+    </header>
+
+    <section class="sign-selector">
+      <p class="label">💫 Choose your sign 💫</p>
+      <div class="sign-grid" id="sign-grid"></div>
+    </section>
+
+    <section class="result" id="result" hidden>
+      <div class="result-header">
+        <span class="result-emoji" id="result-emoji"></span>
+        <div>
+          <h2 id="result-sign-name"></h2>
+          <p class="result-sub">Today's Fortune</p>
+        </div>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <div class="card-top">
+            <span class="card-emoji">🌟</span>
+            <span class="card-label">Overall</span>
+          </div>
+          <div class="stars" id="stars-overall"></div>
+          <p class="card-text" id="text-overall"></p>
+        </div>
+        <div class="card">
+          <div class="card-top">
+            <span class="card-emoji">💕</span>
+            <span class="card-label">Love</span>
+          </div>
+          <div class="stars" id="stars-love"></div>
+          <p class="card-text" id="text-love"></p>
+        </div>
+        <div class="card">
+          <div class="card-top">
+            <span class="card-emoji">💼</span>
+            <span class="card-label">Work</span>
+          </div>
+          <div class="stars" id="stars-work"></div>
+          <p class="card-text" id="text-work"></p>
+        </div>
+        <div class="card">
+          <div class="card-top">
+            <span class="card-emoji">🍀</span>
+            <span class="card-label">Money</span>
+          </div>
+          <div class="stars" id="stars-money"></div>
+          <p class="card-text" id="text-money"></p>
+        </div>
+      </div>
+
+      <div class="lucky-box">
+        <span class="lucky-title">🌈 Lucky Color</span>
+        <span class="lucky-value" id="lucky-color"></span>
+      </div>
+      <div class="lucky-box">
+        <span class="lucky-title">🔢 Lucky Number</span>
+        <span class="lucky-value" id="lucky-number"></span>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
